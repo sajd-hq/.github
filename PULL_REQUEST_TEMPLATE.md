@@ -13,7 +13,7 @@
 
 ## Data-flow and privacy impact
 
-Policy: [DATA-PRIVACY.md](https://github.com/sajd-hq/sajd-docs/blob/main/DATA-PRIVACY.md). Diagnostics must not collect or persist identifiers, prayer data, location, raw logs, credentials or free-text personal data. No automatic telemetry in Prototype 1.
+Policy: [DATA-PRIVACY.md](https://github.com/sajd-hq/sajd-docs/blob/main/DATA-PRIVACY.md) (access restricted to authorized contributors). Diagnostics must not collect or persist identifiers, prayer data, location, raw logs, credentials or free-text personal data. No automatic telemetry in Prototype 1. Public organization guidance: never disclose private user data, credentials or internal artifacts. Authorized contributors can access the canonical private policy.
 
 - [ ] This PR does **not** change data collection, telemetry, diagnostics, schemas, transport, storage, retention, logging or crash tooling.
 - [ ] This PR **does** change one of those. Complete the rest of this section.
