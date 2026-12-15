@@ -22,3 +22,10 @@
 ## Additional context
 
 <!-- Screenshots, hardware notes, known limitations, follow-up work, or anything useful to the reviewer. Delete if not applicable. -->
+
+## Privacy boundary
+
+Follow the canonical [DATA-PRIVACY.md](https://github.com/sajd-hq/sajd-docs/blob/main/DATA-PRIVACY.md) (access restricted to authorized contributors). Reporting is structured-only by default. Free text requires written product-owner approval. Use synthetic data only in engineering systems. Public organization guidance: never disclose private user data, credentials or internal artifacts. Authorized contributors can access the canonical private policy.
+
+- [ ] No real user data or secrets in code, fixtures, logs or artifacts.
+- [ ] Privacy-impacting changes describe the data flow and include owner approval and synthetic test evidence.

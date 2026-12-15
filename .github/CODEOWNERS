@@ -1,0 +1,5 @@
+# Privacy-critical guidance and repository paths require product-owner review.
+/AGENTS.md @smh786
+/.github/ @smh786
+/PULL_REQUEST_TEMPLATE.md @smh786
+/README.md @smh786
