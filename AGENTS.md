@@ -14,3 +14,13 @@ Follow the canonical [DATA-PRIVACY.md](https://github.com/sajd-hq/sajd-docs/blob
 - Validate against the typed, bounded allowlist on both client and server. Reject unknown and nested fields. Never store or log rejected payloads.
 - No exceptions without a documented privacy assessment and explicit product-owner approval. Raise an incident per the policy if real data is exposed.
 - Changes to collection, telemetry, schemas, transport, storage, retention or logs need the PR template privacy section completed.
+
+## Manual privacy review (public repository)
+
+No automated privacy check runs on this repository: GitHub does not let a public repository call the private reusable check, and the checker is not duplicated here. The product owner reviews every change manually. Do not copy private checks or runner configuration here.
+
+Before approving, the reviewer confirms:
+
+- [ ] No tester data, credentials or internal artifacts in the diff, the PR history, screenshots or the description.
+- [ ] The canonical link and the statement "Reporting is structured-only by default. Free text requires written product-owner approval." are intact in `AGENTS.md`, `.github/copilot-instructions.md` and `PULL_REQUEST_TEMPLATE.md`.
+- [ ] Product-owner (`@smh786`) approval is recorded on the PR.
