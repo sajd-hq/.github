@@ -1,0 +1,6 @@
+# Privacy-critical paths need product-owner review. See DATA-PRIVACY.md.
+# GitHub Free cannot make this mandatory (see project/Privacy-Enforcement.md in sajd-docs),
+# so the product owner approves these changes manually before merge.
+/AGENTS.md @smh786
+/PULL_REQUEST_TEMPLATE.md @smh786
+/README.md @smh786
